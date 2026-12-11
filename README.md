@@ -38,7 +38,7 @@ I am a senior majoring in **Computing in the Arts (Video Game Development)** wit
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | ![Python](https://shields.io) ![C#](https://shields.io) ![Java](https://shields.io) ![SQL](https://shields.io) |
-| **Game & Computer Vision** | ![Unity](https://shields.io) ![OpenCV](https://shields.io) `MediaPipe` `cvzone` |
-| **AI & Data** | `LLMs / Generative AI` ![Pandas](https://shields.io) ![NumPy](https://shields.io) |
-| **Cloud & DevOps** | ![AWS](https://shields.io) ![Docker](https://shields.io) ![Git](https://shields.io) ![GitHub](https://shields.io) |
+| **Languages** | ![Python] ![C#] ![Java] ![SQL] |
+| **Game & Computer Vision** | ![Unity]![OpenCV]`MediaPipe` `cvzone` |
+| **AI & Data** | `LLMs / Generative AI` ![Pandas] ![NumPy] |
+| **Cloud & DevOps** | ![AWS] ![Docker] ![Git]![GitHub] |
