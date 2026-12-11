@@ -38,7 +38,7 @@ I am a senior majoring in **Computing in the Arts (Video Game Development)** wit
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | 'Python' 'C#' 'Java' 'SQL' |
-| **Game & Computer Vision** | 'Unity' 'OpenCV' `MediaPipe` `cvzone` |
-| **AI & Data** | `LLMs / Generative AI` 'Pandas' 'NumPy' |
-| **Cloud & DevOps** | 'AWS' 'Docker' 'Git' 'GitHub' |
+| **Languages** | `Python` `C#` `Java` `SQL` |
+| **Game & Computer Vision** | `Unity` `MediaPipe` `OpenCV` `cvzone` |
+| **AI & Data** | `LLMs / Generative AI` `Pandas` `NumPy` |
+| **Cloud & DevOps** | `AWS (DynamoDB, S3, IAM, Bedrock)` `Docker` `Git` `GitHub` |
