@@ -4,9 +4,6 @@
 
 **Computing in the Arts (Video Game Development) & Computer Science Student | Software & Applied AI Developer**
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Email](https://shields.io)](mailto:jacobxander04@gmail.com)
-
 </div>
 
 ---
@@ -30,7 +27,6 @@ I am a senior majoring in **Computing in the Arts (Video Game Development)** wit
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **AI Syllabus Summarizer & Planner** | Parses uploaded course syllabi using LLMs to automatically extract deadlines, grading policies, and learning goals into a structured student calendar. | `Python` `LLMs` `Generative AI` |
 | **Unity Real-Time Body Tracking** | Streams live webcam skeletal landmarks into Unity to drive real-time character movement and interactive scene controls. | `C#` `Unity` `Python` `MediaPipe` `OpenCV` `cvzone` |
 | **TSP Simulated Annealing Visualizer** | Interactive optimization simulation solving the NP-hard Traveling Salesperson Problem, rendering live route convergence and cooling schedules. | `Python` `Algorithms` `Data Visualization` |
 | **Containerized App Workflow** | Reproducible multi-environment container setup demonstrating clean dependency isolation and deployment workflows. | `Docker` `Git` |
